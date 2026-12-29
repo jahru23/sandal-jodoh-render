@@ -1,0 +1,27 @@
+{
+  "title": "Sandal Jodoh — Di Kota Ini Semua Orang Lahir Cuma Bawa Satu Sandal",
+  "fps": 30,
+  "duration": 103.2,
+  "shots": [
+    { "id": 1,  "f": 1,    "s": 0.00,  "e": 3.80,   "title": "Kota Satu Sandal",           "name": "Kota Satu Sandal" },
+    { "id": 2,  "f": 115,  "s": 3.80,  "e": 6.50,   "title": "Sandal Dipegang Jodohmu",    "name": "Sandal Dipegang Jodohmu" },
+    { "id": 3,  "f": 196,  "s": 6.50,  "e": 11.86,  "title": "Jomblo Betis Gede Sebelah",  "name": "Jomblo Betis Gede Sebelah" },
+    { "id": 4,  "f": 357,  "s": 11.86, "e": 15.70,  "title": "Pasar Adu Ukuran Sandal",    "name": "Pasar Adu Ukuran Sandal" },
+    { "id": 5,  "f": 472,  "s": 15.70, "e": 22.20,  "title": "Swallow vs Eiger di Bakso",  "name": "Swallow vs Eiger di Bakso" },
+    { "id": 6,  "f": 667,  "s": 22.20, "e": 28.00,  "title": "Kenalan Sama Jono",          "name": "Kenalan Sama Jono" },
+    { "id": 7,  "f": 841,  "s": 28.00, "e": 32.90,  "title": "Keliling Kota Zonk Terus",   "name": "Keliling Kota Zonk Terus" },
+    { "id": 8,  "f": 988,  "s": 32.90, "e": 39.66,  "title": "Ketemu Sari di Minimarket",  "name": "Ketemu Sari di Minimarket" },
+    { "id": 9,  "f": 1191, "s": 39.66, "e": 46.27,  "title": "Dicoba dan Pas Banget!",     "name": "Dicoba dan Pas Banget!" },
+    { "id": 10, "f": 1389, "s": 46.27, "e": 49.18,  "title": "Woi Itu Sandal Saya!",       "name": "Woi Itu Sandal Saya!" },
+    { "id": 11, "f": 1476, "s": 49.18, "e": 55.96,  "title": "Flashback Masjid & 3 Istri", "name": "Flashback Masjid & 3 Istri" },
+    { "id": 12, "f": 1680, "s": 55.96, "e": 61.12,  "title": "Pak Haji Ngejar Ngamuk",     "name": "Pak Haji Ngejar Ngamuk" },
+    { "id": 13, "f": 1835, "s": 61.12, "e": 64.34,  "title": "Kabur Loncat Atap Angkot",   "name": "Kabur Loncat Atap Angkot" },
+    { "id": 14, "f": 1931, "s": 64.34, "e": 66.74,  "title": "Nyerempet Gerobak Bakso",    "name": "Nyerempet Gerobak Bakso" },
+    { "id": 15, "f": 2003, "s": 66.74, "e": 69.72,  "title": "Nyemplung Got & Nyangkut",   "name": "Nyemplung Got & Nyangkut" },
+    { "id": 16, "f": 2093, "s": 69.72, "e": 73.78,  "title": "Sandal Putus Terbang Roket", "name": "Sandal Putus Terbang Roket" },
+    { "id": 17, "f": 2214, "s": 73.78, "e": 77.90,  "title": "Mendarat di Kaki Mbak Ayu",  "name": "Mendarat di Kaki Mbak Ayu" },
+    { "id": 18, "f": 2338, "s": 77.90, "e": 84.45,  "title": "Lari & Teriak Jodoh!",       "name": "Lari & Teriak Jodoh!" },
+    { "id": 19, "f": 2534, "s": 84.45, "e": 95.03,  "title": "Pentol Bakso & Ganti 50rb",  "name": "Pentol Bakso & Ganti 50rb" },
+    { "id": 20, "f": 2852, "s": 95.03, "e": 103.20, "title": "Outro Masjid & Subscribe",   "name": "Outro Masjid & Subscribe" }
+  ]
+}
